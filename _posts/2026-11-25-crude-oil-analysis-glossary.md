@@ -72,7 +72,7 @@ markdown_content: |-
 
   ## Data and decisions: can the number be trusted and used
 
-  **Representative sample.** A sample whose composition matches the tank, pipeline or cargo it stands for. Manual sampling (ASTM D4057, API MPMS Chapter 8.1) defines upper, middle and lower spot samples; automatic pipeline sampling follows ASTM D4177. A stratified tank can make one spot sample misleading, as our article on [crude oil tank stratification](/blog/crude-oil-tank-stratification) shows.
+  **Representative sample.** A sample whose composition matches the tank, pipeline or cargo it stands for. Manual sampling (ASTM D4057, API MPMS Chapter 8.1) defines upper, middle and lower spot samples; automatic pipeline sampling follows ASTM D4177. A stratified tank can make one spot sample misleading, as our article on [crude oil tank stratification](/blog/crude-oil-tank-stratification) shows. Our [guide to crude oil sampling](/blog/crude-oil-sampling) compares the sample types and the mixing and handling that keep a sample representative up to the analyzer.
 
   **Repeatability and reproducibility (r and R).** Precision statements in each method. Repeatability is the largest expected difference between two results by one operator on the same apparatus; reproducibility, between two laboratories. Both are set so that a larger difference occurs about once in twenty cases. A change smaller than R between two laboratories is not evidence of a different oil.
 

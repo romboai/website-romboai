@@ -49,7 +49,7 @@ markdown_content: |-
   | Treating outlets | Has treatment achieved the required quality? | Treatment adjustment and further testing |
   | Product tanks | Does the final blend meet its specification? | Reblending, release and shipment |
 
-  A receipt sample answers a commercial question. A blend-header sample represents what is actually entering the plant. Neither automatically represents every layer of a storage tank; [why crude tanks stratify and how refineries detect it](/blog/crude-oil-tank-stratification) is covered in a separate guide. Manual petroleum sampling has its own [ASTM practice, D4057](https://www.astm.org/standards-and-solutions/ASTM-Energy-Standards-and-Solutions); sampling location, timing, handling and sample identity belong beside every result.
+  A receipt sample answers a commercial question. A blend-header sample represents what is actually entering the plant. Neither automatically represents every layer of a storage tank; [why crude tanks stratify and how refineries detect it](/blog/crude-oil-tank-stratification) is covered in a separate guide. Manual petroleum sampling has its own [ASTM practice, D4057](https://www.astm.org/standards-and-solutions/ASTM-Energy-Standards-and-Solutions); sampling location, timing, handling and sample identity belong beside every result. Our [guide to crude oil sampling](/blog/crude-oil-sampling) covers manual and automatic methods (ASTM D4057 and D4177) and which sample type fits each of the questions above.
 
   ## Incoming crude: what the principal tests measure
 
