@@ -292,7 +292,7 @@ for (const optedIn of [false, true]) {
     await page.locator("#botCheck").fill(expectedBotAnswer || "7");
     await page.locator("#terms").check();
     if (optedIn) await optIn.check();
-    await page.getByRole("button", { name: "Book a demo", exact: true }).click();
+    await page.getByRole("button", { name: "Send request", exact: true }).click();
     await expect(page.locator(".hero-contact-form").getByRole("status")).toContainText("received successfully");
     const data = await payloadOf(request);
     expect(data.get("form_type")).toBe("contact");
