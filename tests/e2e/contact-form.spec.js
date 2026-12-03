@@ -75,7 +75,7 @@ test("home -> contact form submit -> confirmation", async ({ page }) => {
 
   // Submit the form; it posts to the Make.com webhook via fetch and renders
   // the success UI client-side (no redirect back from the endpoint).
-  await page.getByRole("button", { name: /book a demo/i }).click();
+  await page.getByRole("button", { name: /send request/i }).click();
 
   // The success message is injected client-side once the webhook responds OK.
   const status = page.locator(".hero-contact-form").getByRole("status");

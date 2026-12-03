@@ -27,7 +27,54 @@
     cursor: pointer;
     margin: 0;
   }
+  #contact-form .form-help {
+    color: #4d5358;
+    font-size: 13px;
+    line-height: 1.45;
+    margin-top: 6px;
+  }
+  .contact-next-steps {
+    margin-top: 2rem;
+    max-width: 34em;
+    color: #fff;
+  }
+  .contact-next-steps h2 {
+    color: #fff;
+    font-size: 20px;
+    line-height: 1.3;
+    margin: 0 0 0.75rem;
+  }
+  .contact-next-steps ol {
+    padding-left: 1.25rem;
+    margin: 0 0 0.75rem;
+  }
+  .contact-next-steps li {
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0 0 0.5rem;
+  }
+  .contact-next-steps p {
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.5;
+    opacity: 0.85;
+    margin: 0;
+  }
 </style>
+{%- if page.next_steps -%}
+{%- capture contact_next_steps -%}
+<h2>{{ page.next_steps_title | default: "What happens after you send this" }}</h2>
+<ol>
+  {%- for step in page.next_steps %}
+  <li><strong>{{ step.title }}</strong> {{ step.text }}</li>
+  {%- endfor %}
+</ol>
+{%- if page.next_steps_note %}
+<p>{{ page.next_steps_note }}</p>
+{%- endif -%}
+{%- endcapture -%}
+{%- endif -%}
 <div class="container-fluid hero-section hero-contact-section">
     <video class="hero-video" autoplay muted loop playsinline controlslist="nodownload" data-desktop-only="true" preload="none" aria-hidden="true">
         <source data-src="{{ site.baseurl }}/img/hero_back_play.mp4" type="video/mp4"/>
@@ -39,9 +86,14 @@
     <div class="z-1 container custom-container position-relative">
         <div class="row justify-content-center align-items-start">
             <div class="col-md-6 hero-copy">
-                <p class="hero-eyebrow fw-bold text-uppercase mb-2">Get started</p>
-                <h1 class="text-white m-0"><span class="text-highlight">Book a demo</span></h1>
-                <p class="hero-sub text-white mb-0">Share your analytical challenge. We will assess technical fit, data or sample requirements, and the fastest path to a focused pilot.</p>
+                <p class="hero-eyebrow fw-bold text-uppercase mb-2">{{ page.hero_eyebrow | default: "Get started" }}</p>
+                <h1 class="text-white m-0"><span class="text-highlight">{{ page.hero_title | default: "Book a demo" }}</span></h1>
+                <p class="hero-sub text-white mb-0">{{ page.hero_subtitle | default: "Share your analytical challenge. We will assess technical fit, data or sample requirements, and the fastest path to a focused pilot." }}</p>
+                {%- if contact_next_steps %}
+                <div class="contact-next-steps d-none d-md-block">
+                    {{ contact_next_steps }}
+                </div>
+                {%- endif %}
             </div>
             <div class="col-md-6 hero-contact-form position-relative ">
                 <div class="bg-white border border-secondary rounded-3 shadow p-4 text-start text-dark">
@@ -86,7 +138,7 @@
                                    placeholder="Telephone" autocomplete="tel">
                         </div>
                         <div class="form-group mb-3">
-                            <label for="role" class="label">Role</label>
+                            <label for="role" class="label">Role (optional)</label>
                             <div class="input-group">
                                 <select name="role" id="role"
                                         class="form-control bg-light border-0 border-secondary rounded-1">
@@ -103,9 +155,10 @@
                         </div>
                         <div class="form-group mb-3">
                             <label for="query" class="label">Analytical challenge <span aria-hidden="true">*</span></label>
-                            <textarea required name="query" id="query"
+                            <textarea required name="query" id="query" aria-describedby="query-help"
                                       class="form-control bg-light border-0 border-secondary rounded-1"
-                                      placeholder="Tell us about your sample type, current workflow, target decision, and validation needs."></textarea>
+                                      placeholder="Example: crude oil, API gravity and sulfur by ASTM methods, about 30 samples with lab results."></textarea>
+                            <p id="query-help" class="form-help mb-0">A few lines are enough: the material, the properties you test, the reference methods you use, the precision you need and roughly how many samples have reference results. No files needed.</p>
                         </div>
                         <div class="mb-3">
                             {% include newsletter_consent.html id="contact-newsletter-opt-in" %}
@@ -138,7 +191,7 @@
                             </div>
                             <div class="col-md-4 text-md-end text-center">
                                 <button type="submit" class="btn rounded-pill px-4 py-2 label"
-                                        style="background:#FE900F; color: white; padding:16px;">Book a demo
+                                        style="background:#FE900F; color: white; padding:16px;">Send request
                                 </button>
                             </div>
                         </div>
@@ -150,6 +203,11 @@
                         </div>
                     </form>
                 </div>
+                {%- if contact_next_steps %}
+                <div class="contact-next-steps d-md-none">
+                    {{ contact_next_steps }}
+                </div>
+                {%- endif %}
             </div>
         </div>
     </div>

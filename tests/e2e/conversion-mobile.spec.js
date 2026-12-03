@@ -28,7 +28,7 @@ for (const width of [375, 390, 1280]) {
     const expectedBotAnswer = await page.locator('#botCheck').getAttribute('data-expected');
     await page.locator('#botCheck').fill(expectedBotAnswer || '7');
     await page.locator('#terms').check();
-    await page.getByRole('button', { name: /book a demo/i }).click();
+    await page.getByRole('button', { name: /send request/i }).click();
     await expect(page.locator('.hero-contact-form').getByRole('status')).toContainText('received successfully');
     const leads = await page.evaluate(() => window.__romboEvents.filter(e => e.event === 'generate_lead'));
     expect(leads).toHaveLength(1);
