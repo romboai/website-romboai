@@ -76,7 +76,7 @@ markdown_content: |-
 
   Water is what makes this hard. Because water is denser than crude, it tends to flow along the bottom of the pipe at low velocity. The Khark study measured the ratio of water concentration at the top and bottom of the line (C1/C2), which the authors, following API and ISO limits, required to stay between 0.9 and 1.1. At fluid velocities above 2 m/s at the sampling point, their in-line sampler performed acceptably about 90% of the time; at the start and end of each loading and at low rates, mixing was not enough. Their conclusion was to add a static or dynamic mixer upstream, and to prove the system with a water injection test, in which a known volume of water is added to a measured volume of crude and compared with what the sampler finds.
 
-  D4177 also includes an annex on the margin of error as a function of the number of grabs: too few grabs over a parcel, and the receiver cannot represent short-lived changes in the stream. An automatic sampler is therefore a measurement system that needs acceptance testing and monitoring, not a fitting that is installed and forgotten.
+  D4177 also includes an annex on the margin of error as a function of the number of grabs: too few grabs over a parcel, and the receiver cannot represent short-lived changes in the stream. An automatic sampler is therefore a measurement system that needs acceptance testing and monitoring, not a fitting that is installed and forgotten. Online analyzers on a crude line need the same care; our [comparison of laboratory, at-line and online crude oil analyzers](/blog/crude-oil-analyzers-compared) covers their sample systems and how their results are validated against the laboratory.
 
   ## From receiver to analyzer: mixing and handling (ASTM D5854)
 
