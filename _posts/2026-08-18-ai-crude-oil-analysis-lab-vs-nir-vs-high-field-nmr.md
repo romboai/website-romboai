@@ -26,7 +26,7 @@ markdown_content: |-
   - **High-Field NMR** produces detailed molecular spectra for deep structural analysis, but specialized instruments and expertise increase operating complexity.
   - **Rombo AI** combines benchtop NMR with pre-trained machine learning models to convert spectra into property estimates for routine monitoring. The models are designed to transfer across instruments and sites; transfer still has to be checked on your own instruments.
 
-  The right choice depends on whether you need an authoritative assay, quick screening of a known stream, detailed molecular analysis, or repeatable monitoring of several properties.
+  The right choice depends on whether you need an authoritative assay, quick screening of a known stream, detailed molecular analysis, or repeatable monitoring of several properties. This article compares analytical techniques; for where the measurement is made, in the laboratory, at-line or online, see our [comparison of crude oil analyzers](/blog/crude-oil-analyzers-compared).
 
   ## Comparison at a glance
 

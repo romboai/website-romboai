@@ -71,7 +71,7 @@ markdown_content: |-
 
   ## Which one fits your decision?
 
-  Start from the decision the number drives and from where the sample is, not from the instrument.
+  Start from the decision the number drives and from where the sample is, not from the instrument. For the same choice beyond the two spectroscopies, including direct analyzers for water cut, density, sulfur and vapour pressure, see our [comparison of laboratory, at-line and online crude oil analyzers](/blog/crude-oil-analyzers-compared).
 
   | Your situation | Usually fits | Why | Check first |
   | --- | --- | --- | --- |
