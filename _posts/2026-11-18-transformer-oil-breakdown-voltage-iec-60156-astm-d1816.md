@@ -75,7 +75,7 @@ markdown_content: |-
   | Low BDV, water higher than last sample | Wet oil, or a wet sample | Sampling temperature and container; Karl Fischer (IEC 60814) and relative saturation; resample |
   | Low BDV, water unchanged | Particles, fibres or conducting contamination | Particle count (IEC 60970); filtration; condition of the sampling point |
   | Low BDV with high scatter between breakdowns | Uneven contamination, bubbles or handling | Fresh filling after the specified standing time |
-  | High BDV, acidity rising and interfacial tension falling | Clean but ageing oil | Trend acidity (IEC 62021) and interfacial tension; check inhibitor content |
+  | High BDV, acidity rising and interfacial tension falling | Clean but ageing oil | Trend [acidity](/blog/transformer-oil-acidity) (IEC 62021) and interfacial tension; check inhibitor content |
   | Values jump between laboratories | Different method, gap or temperature | Confirm method, electrodes, gap and sample temperature on both reports |
 
   ## Where an NMR-based property panel fits
