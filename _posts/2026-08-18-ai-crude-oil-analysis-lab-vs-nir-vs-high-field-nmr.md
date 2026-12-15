@@ -110,6 +110,8 @@ markdown_content: |-
 
   **Want to check whether this fits your crude slate? [Request a feasibility review](https://rombo.ai/nmr-feasibility/): we look at the properties you measure today, the reference data available, and what a focused pilot would need to demonstrate.**
 
+  To receive new guides like this one, subscribe to the Rombo AI newsletter at the bottom of this page.
+
   ## FAQs
 
   - **Can AI-assisted NMR replace certified laboratory testing?** Certified laboratory testing remains necessary when regulations, contracts, or disputes require an approved assay. Rombo AI supports operational analysis rather than replacing certified testing. You can use rapid results for routine decisions while reserving certified tests for required cases.
