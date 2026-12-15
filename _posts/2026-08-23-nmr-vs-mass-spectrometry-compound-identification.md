@@ -1,6 +1,6 @@
 ---
 title: 'NMR vs Mass Spectrometry for Compound Identification'
-seo_title: 'NMR vs Mass Spectrometry for Compound Identification | Rombo AI'
+seo_title: 'NMR vs Mass Spec: Key Differences and When to Use Each | Rombo AI'
 date: 2026-08-23T07:00:00.000Z
 permalink: /blog/nmr-vs-mass-spectrometry-compound-identification
 layout: article
@@ -9,6 +9,7 @@ image_alt: Analytical chemist working beside a mass spectrometer in a laboratory
 image_caption: 'A technician in the IAEA Nuclear Mass Spectrometry Laboratory in Seibersdorf, Austria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mass_Spectrometry_Laboratory_(06410488)_(5113869096).jpg" rel="noopener noreferrer" target="_blank">Dean Calma/IAEA Imagebank</a>, via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/" rel="license noopener noreferrer" target="_blank">CC BY-SA 2.0</a>.'
 author: 'Martina [Marketing Specialist, Rombo AI]'
 excerpt: NMR reveals chemical environments and atomic connectivity, while mass spectrometry constrains mass, formula, and fragmentation. Learn which technique to use first and when combining them produces a more defensible compound identification.
+description: "NMR vs mass spec: what each measures, sensitivity, isomers, mixtures and quantitation, plus a table on when to run MS first, NMR first or both."
 markdown_content: |-
   ## TL;DR
 
@@ -19,6 +20,20 @@ markdown_content: |-
   - **The strongest workflow is often sequential:** use MS to constrain composition, then NMR to resolve connectivity, with automated candidate ranking supporting—not replacing—the chemist’s review.
 
   *This comparison is part of our [compound identification guide](/blog/what-is-compound-identification-analytical-chemistry), which explains what NMR, MS, IR and GC-MS each contribute and how laboratories report confidence in an identity.*
+
+  ## NMR vs mass spec at a glance
+
+  | | NMR spectroscopy | Mass spectrometry (MS) |
+  | --- | --- | --- |
+  | What it measures | How magnetic nuclei (¹H, ¹³C and others) respond in a magnetic field: chemical environments and connectivity | Gas-phase ions by mass-to-charge ratio (*m/z*): mass, formula, isotope pattern and fragments |
+  | Sensitivity | Lower; usually needs more material, depending on field strength, probe and experiment | Much higher; detects trace components, especially after GC or LC separation |
+  | Isomers | Strong: correlations and couplings can distinguish constitutional isomers and often stereochemistry | Limited: isomers share the same exact mass; fragmentation or retention may separate them |
+  | Mixtures | Signals overlap; works best on isolated compounds or simple mixtures | Strong when coupled to chromatography (GC-MS, LC-MS) |
+  | Sample after analysis | Non-destructive: the sample can be recovered | Destructive: the analyte is ionized and consumed, usually in small amounts |
+  | Quantitation | Signal area is proportional to the number of nuclei, so qNMR can quantify against an internal standard | Response depends on ionization efficiency, so quantitation usually needs compound-specific calibration |
+  | Typical role in identification | Tests how the atoms are connected | Constrains the formula and screens for components |
+
+  The [decision matrix](#nmr-vs-ms-a-practical-decision-matrix) further down shows which technique to start with in seven common situations, and the [worked example](#worked-example-two-cho-isomers) shows both on two isomers with the same formula.
 
   ## What NMR and mass spectrometry actually measure
 
@@ -84,7 +99,7 @@ markdown_content: |-
 
   ## How to combine NMR and MS without duplicating work
 
-  A combined workflow should pass constraints forward rather than repeat the whole analysis on both instruments.
+  A combined workflow should pass constraints forward rather than repeat the whole analysis on both instruments. For a longer walk-through of how the two data sets feed candidate generation, see [combining NMR and mass spectrometry for AI structure elucidation](/blog/combine-nmr-mass-spectrometry-ai-structure-elucidation); for the full sequence from first signal to reported identity, see the [unknown compound identification workflow](/blog/unknown-compound-identification-workflow).
 
   1. **Define the identification threshold.** Decide whether the output can be tentative, probable, or must be confirmed against an authentic standard.
   2. **Separate or assess the mixture.** Use LC, GC, or another fractionation method when multiple components would otherwise generate composite spectra.
@@ -104,11 +119,17 @@ markdown_content: |-
 
   If manual NMR candidate review is the bottleneck in your compound-identification workflow, [open Spectra](https://spectra.rombo.ai) to evaluate the NMR-first workflow on an appropriate spectrum. Treat the ranked result as the next analytical step, then confirm it with the orthogonal evidence your application requires.
 
+  To receive new guides like this one, subscribe to the Rombo AI newsletter at the bottom of this page.
+
   ## FAQs
 
   ### Is NMR better than mass spectrometry for compound identification?
 
   Neither is universally better. MS is usually the better first choice for trace detection, rapid screening, and complex mixtures, while NMR is stronger for connectivity, isomer discrimination, and structural context when enough sample is available.
+
+  ### Is NMR a type of mass spectrometry?
+
+  No. NMR measures how atomic nuclei respond to radio-frequency energy in a magnetic field and leaves the sample intact; mass spectrometry ionizes molecules and separates the ions by mass-to-charge ratio. They are often mentioned together because both are used to work out structures, but they measure different physical properties and answer different questions.
 
   ### Can mass spectrometry determine a complete molecular structure?
 
@@ -124,5 +145,5 @@ markdown_content: |-
 
   ### Does a library match confirm compound identity?
 
-  A library match supports a candidate only within the reference coverage and measurement conditions. Confirmation requires the evidence level defined by the laboratory, which may include retention agreement, orthogonal spectra, and analysis of an authentic standard under the same conditions.
+  A library match supports a candidate only within the reference coverage and measurement conditions ([how spectral matching and library search work](/blog/spectral-matching-library-search-compound-identification)). Confirmation requires the evidence level defined by the laboratory, which may include retention agreement, orthogonal spectra, and analysis of an authentic standard under the same conditions.
 ---
