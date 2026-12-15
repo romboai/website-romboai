@@ -1,6 +1,6 @@
 ---
 title: "Transformer Oil Breakdown Voltage: What IEC 60156 and ASTM D1816 Tell You, and What They Don't"
-seo_title: 'Transformer Oil Breakdown Voltage: IEC 60156 vs ASTM D1816 | Rombo AI'
+seo_title: 'ASTM D1816 vs IEC 60156: Transformer Oil Breakdown Voltage | Rombo AI'
 date: 2026-11-18T06:00:00.000Z
 last_modified_at: 2026-11-18T06:00:00.000Z
 permalink: /blog/transformer-oil-breakdown-voltage
@@ -12,6 +12,7 @@ image_width: 1600
 image_height: 900
 image_caption: 'Three breakdown voltage methods, three test geometries. Original schematic by Rombo AI; not to scale. ASTM D877 values as reported by an instrument maker and a transformer service company.'
 excerpt: 'What the transformer oil breakdown voltage test measures, how IEC 60156, ASTM D1816 and ASTM D877 differ, what moves the result, and why a high value does not prove the oil is healthy.'
+description: "ASTM D1816, IEC 60156 and ASTM D877 compared: electrodes, gap and voltage ramp, what moves the result, and why a high value does not prove healthy oil."
 markdown_content: |-
   ## TL;DR
 
