@@ -155,5 +155,5 @@ markdown_content: |-
   Narrow the claim before widening the model. Report it as validated where it passed, send the rest to the reference method, and add calibration samples where it failed. Then validate again on new samples.
 
   ### Does a pre-trained AI model need less validation?
-  No. Pre-training can reduce the calibration samples a property needs. The validation set, the reference method and the acceptance criteria stay the same, because they test the result, not the way the model was built.
+  No. Pre-training can reduce the calibration samples a property needs, as our guide to [calibration sample counts](/blog/how-many-calibration-samples-spectroscopy-model) explains. The validation set, the reference method and the acceptance criteria stay the same, because they test the result, not the way the model was built.
 ---
