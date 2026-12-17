@@ -1,6 +1,7 @@
 ---
 title: 'How to Measure Water Content in Transformer Oil: Karl Fischer (IEC 60814) and Faster Alternatives'
-seo_title: 'Water Content in Transformer Oil: Karl Fischer and Alternatives | Rombo AI'
+seo_title: 'IEC 60814 Karl Fischer: Water Content in Transformer Oil | Rombo AI'
+description: "IEC 60814 and ASTM D1533 coulometric Karl Fischer for water in transformer oil: direct injection vs oven, why results scatter, and what a ppm value means."
 date: 2026-10-14T06:00:00.000Z
 permalink: /blog/water-content-transformer-oil-karl-fischer
 layout: article
@@ -74,7 +75,7 @@ markdown_content: |-
 
   ## Where NMR-based property models fit
 
-  Rombo AI builds property models on benchtop NMR spectra and benchmarks each property against the customer's reference method. Our [foundation model](/blog/rose_foundation_model_NMR_spectral_data) is pre-trained on NMR spectra and is designed to need fewer reference samples per property than a model trained from scratch.
+  Rombo AI builds property models on benchtop NMR spectra and benchmarks each property against the customer's reference method. Our [foundation model](/blog/rose_foundation_model_NMR_spectral_data) is pre-trained on NMR spectra and is designed to need fewer reference samples per property than a model trained from scratch. How many samples a property model needs, and how to choose them, is covered in our guide to [calibration sample counts](/blog/how-many-calibration-samples-spectroscopy-model).
 
   For water, the reference stays IEC 60814. Trace water in dry oil is a demanding target for any indirect method, so we treat it as a question to answer with your data, not as an assumption. The useful starting point is the same discipline described above: paired samples, a documented sampling temperature, duplicate Karl Fischer analyses, and acceptance metrics agreed before a pilot begins. NMR signals are quantitative when acquisition is controlled, as our guide to [qNMR purity, calibration and accuracy](/blog/quantitative-nmr-qnmr-purity-calibration-accuracy) explains. Predicting a property such as water from a spectrum is a further step, and that step is what a validation has to test.
 

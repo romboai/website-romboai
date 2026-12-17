@@ -99,7 +99,7 @@ markdown_content: |-
 
   ## How many transfer samples, and which ones?
 
-  There is no universal number. The useful rules are qualitative.
+  There is no universal number. The useful rules are qualitative, and they are close to those for choosing the calibration samples themselves, covered in our guide to [how many calibration samples a property model needs](/blog/how-many-calibration-samples-spectroscopy-model).
 
   - **Span the range.** Transfer samples should cover the property range and the spectral variation you expect in routine work, including the extremes. A selection algorithm such as Kennard-Stone picks samples that are spread out in the spectral space, which is what the simulation used.
   - **Measure back to back.** A sample that changes between runs, for example by losing volatiles or taking up water, adds a difference that is not instrument-related. Measure on both instruments close together, or use stable standards.

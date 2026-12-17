@@ -42,7 +42,7 @@ markdown_content: |-
 
   **Sulfur.** ASTM D4294 lists crude oil within its scope. Its interlaboratory precision covers 17 mg/kg to 4.6% by mass; samples above that range are diluted, at the cost of larger errors.
 
-  **Acidity.** Crude is a difficult matrix for titration. The ASTM D8045 scope notes that D664 was developed for lubricants and biodiesel and that its solvent does not dissolve some crudes, bitumen and waxy samples well, while color-indicator methods struggle with dark samples. Different acid number methods may not give numerically equivalent results, so the method belongs on the report next to the number.
+  **Acidity.** Crude is a difficult matrix for titration. The ASTM D8045 scope notes that D664 was developed for lubricants and biodiesel and that its solvent does not dissolve some crudes, bitumen and waxy samples well, while color-indicator methods struggle with dark samples. Different acid number methods may not give numerically equivalent results, so the method belongs on the report next to the number. Our note on [TAN in crude oil: ASTM D664 vs D974 vs D8045](/blog/tan-crude-oil-astm-d664-d974) compares the three methods in detail.
 
   In practice, that is one sample split into three aliquots, three preparations, three instruments to calibrate and three sets of quality control charts. None of this is wasted effort: it is what makes the results defensible.
 

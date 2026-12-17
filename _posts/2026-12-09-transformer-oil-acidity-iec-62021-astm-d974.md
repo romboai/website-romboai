@@ -43,7 +43,7 @@ markdown_content: |-
 
   **Specification limits.** For new mineral oil, IEC 60296:2020 sets a maximum of 0.01 mg KOH/g, with IEC 62021-2 as the reference method, as [summarised in Transformers Magazine](https://hrcak.srce.hr/file/363648). The 2016 edition of [ASTM D3487](https://store.astm.org/d3487-16e01.html), since revised, set 0.03 mg KOH/g by D974. For oil in service, [IEC 60422:2024](https://webstore.iec.ch/en/publication/66421) has a clause on acidity and gives ranges by equipment category; read them from the edition your organisation applies.
 
-  Total acid number in crude oil is a different context, with much higher values and a darker matrix; see our note on [API gravity, sulfur and TAN](/blog/api-gravity-sulfur-tan-crude-oil-one-workflow). For insulating oil, keep one method for the life of the trend and state it on every report.
+  Total acid number in crude oil is a different context, with much higher values and a darker matrix; see our note on [API gravity, sulfur and TAN](/blog/api-gravity-sulfur-tan-crude-oil-one-workflow) and our [comparison of ASTM D664, D974 and D8045 for crude oil TAN](/blog/tan-crude-oil-astm-d664-d974). For insulating oil, keep one method for the life of the trend and state it on every report.
 
   ## Why the acids matter more than the number
 
