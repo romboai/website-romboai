@@ -1,6 +1,6 @@
 ---
 title: 'How Spectral Matching and Library Search Work'
-seo_title: 'How Spectral Matching and Library Search Work | Rombo AI'
+seo_title: 'Spectral Library Matching: How Match Scores Work | Rombo AI'
 date: 2026-08-24T07:00:00.000Z
 permalink: /blog/spectral-matching-library-search-compound-identification
 layout: article
@@ -9,6 +9,7 @@ image_alt: Reference mass spectrum showing ion intensity across mass-to-charge v
 image_caption: 'Reference mass spectrum from the <a href="https://webbook.nist.gov/cgi/cbook.cgi?ID=107-92-6" rel="noopener noreferrer" target="_blank">NIST Chemistry WebBook</a>. Image: <a href="https://commons.wikimedia.org/wiki/File:Mass_spec.png" rel="noopener noreferrer" target="_blank">NIST, via Wikimedia Commons</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="license noopener noreferrer" target="_blank">CC0 1.0</a>.'
 author: 'Martina [Marketing Specialist, Rombo AI]'
 excerpt: Spectral matching turns an unknown spectrum into a ranked hit list—but a high score is not automatically an identification. Learn how preprocessing, similarity scores, library coverage, and no-match decisions shape reliable compound identification.
+description: "What a spectral library match score means, why a 90% match is not an identification, forward vs reverse search, and what to do when nothing matches."
 markdown_content: |-
   ## TL;DR
 

@@ -1,6 +1,6 @@
 ---
 title: 'Crude Oil Sampling: Manual and Automatic Methods (ASTM D4057, D4177) and Why Tank Stratification Matters'
-seo_title: 'Crude Oil Sampling: Manual and Automatic Methods | Rombo AI'
+seo_title: 'Crude Oil Sampling: ASTM D4057 Manual vs D4177 Automatic | Rombo AI'
 date: 2026-11-30T06:00:00.000Z
 last_modified_at: 2026-11-30T06:00:00.000Z
 permalink: /blog/crude-oil-sampling
@@ -12,6 +12,7 @@ image_width: 1600
 image_height: 900
 image_caption: 'Manual tank sampling (ASTM D4057 / API MPMS Chapter 8.1) and automatic pipeline sampling (ASTM D4177 / API MPMS Chapter 8.2). Simplified, not to scale. Original diagram by Rombo AI.'
 excerpt: 'How crude oil is sampled by hand and by automatic samplers, what ASTM D4057, D4177 and D5854 cover, which sample answers which question, and why a stratified tank can make a correct spot sample misleading.'
+description: "How crude oil is sampled by hand (ASTM D4057) or by automatic samplers (ASTM D4177), sample handling (D5854), and why tank stratification matters."
 markdown_content: |-
   ## TL;DR
 

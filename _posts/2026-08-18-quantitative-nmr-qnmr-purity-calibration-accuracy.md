@@ -1,6 +1,6 @@
 ---
 title: 'What Is Quantitative NMR (qNMR)? Purity, Calibration Methods, and Accuracy'
-seo_title: 'Quantitative NMR: Purity and Accuracy | Rombo AI'
+seo_title: 'qNMR Purity Calculation: Formula, Standards and Accuracy | Rombo AI'
 date: 2026-08-18T08:00:00.000Z
 permalink: /blog/quantitative-nmr-qnmr-purity-calibration-accuracy
 layout: article
@@ -11,6 +11,7 @@ image_height: 482
 image_alt: Analyst reviewing an NMR spectrum with integrated peaks on a laboratory workstation
 author: 'Silvia Bongiovanni [BD Representative, Rombo AI]'
 excerpt: Quantitative NMR determines concentration or purity from the integrated area of an NMR signal, so a reference of known purity can quantify a chemically different analyte without a compound-specific calibration curve. Accuracy depends on complete relaxation and controlled acquisition rather than on collecting more scans.
+description: "How to calculate purity from a qNMR spectrum: the formula, internal vs external standards, weighing, relaxation delay, and what limits accuracy."
 markdown_content: |-
   ## TL;DR
 
