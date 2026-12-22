@@ -58,7 +58,7 @@ hero_subtitle: "For utility and grid operator oil laboratories. Rombo AI Platfor
       <div class="col-12 col-md-6 col-lg-4">
         <div class="p-4 border rounded-4 h-100" style="background:#FAFAFA;">
           <h3 class="fw-bold h5 text-dark">Periodic snapshots</h3>
-          <p class="text-dark mb-0" style="font-size: 14px;">Test intervals follow the equipment category in maintenance guidance such as IEC 60422. Between two samples, a change in oil condition can go unnoticed.</p>
+          <p class="text-dark mb-0" style="font-size: 14px;">Test intervals follow the equipment category in maintenance guidance such as <a href="{{ '/blog/iec-60422-transformer-oil-condition' | relative_url }}">IEC 60422</a>. Between two samples, a change in oil condition can go unnoticed.</p>
         </div>
       </div>
       <div class="col-12 col-md-6 col-lg-4">

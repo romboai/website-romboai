@@ -67,7 +67,7 @@ markdown_content: |-
 
   **It does not see faults or the paper directly.** Gas from a developing fault needs dissolved gas analysis. Moisture in the paper is inferred from oil water content and temperature, or from dielectric response measurements.
 
-  **Limits depend on the oil and the equipment.** For new mineral oil, IEC 60296:2020 requires at least 30 kV as delivered and at least 70 kV after laboratory treatment, as [summarised in Transformers Magazine](https://hrcak.srce.hr/file/363648). For oil in service, [IEC 60422:2024](https://webstore.iec.ch/en/publication/66421) gives good, fair and poor ranges by equipment category. Read the limits from the edition your organisation applies rather than from a generic table.
+  **Limits depend on the oil and the equipment.** For new mineral oil, IEC 60296:2020 requires at least 30 kV as delivered and at least 70 kV after laboratory treatment, as [summarised in Transformers Magazine](https://hrcak.srce.hr/file/363648). For oil in service, [IEC 60422:2024](https://webstore.iec.ch/en/publication/66421) gives good, fair and poor ranges by equipment category. Read the limits from the edition your organisation applies rather than from a generic table. Our guide to [reading IEC 60422 results](/blog/iec-60422-transformer-oil-condition) explains how a result in each range leads to a maintenance action.
 
   ## From result to next check
 

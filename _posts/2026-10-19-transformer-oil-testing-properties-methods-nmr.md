@@ -1,7 +1,9 @@
 ---
 title: 'Transformer Oil Testing: Which Properties Matter, How They Are Measured, and Where NMR Fits'
-seo_title: 'Transformer Oil Testing: Properties, Methods and NMR | Rombo AI'
+seo_title: 'Transformer Oil Testing Standards and Diagnostics | Rombo AI'
+description: 'Transformer oil testing standards and parameters in one table: IEC and ASTM methods for water, BDV, acidity, DGA and furans, and what each result means.'
 date: 2026-10-19T06:00:00.000Z
+last_modified_at: 2026-12-22T06:00:00.000Z
 permalink: /blog/transformer-oil-testing-properties-methods-nmr
 layout: article
 author: 'Martina [Marketing Specialist, Rombo AI]'
@@ -32,7 +34,7 @@ markdown_content: |-
 
   **IEC 60422:2024** (*Mineral insulating oils in electrical equipment – Supervision and maintenance guidance*, edition 5.0) covers oil in service. Its [table of contents](https://assets.vde-verlag.de/iec-normen/preview-pdf/info_iec60422%7Bed5.0%7Db.pdf) shows how a programme is built: a table of equipment categories, a table of recommended test frequencies, a clause on sampling oil from equipment, and one clause per test, from colour and breakdown voltage to PCBs, corrosive sulphur and dibenzyl disulphide (DBDS). The 2024 edition removed category O and merged it into category A.
 
-  Two consequences follow. Limits and intervals depend on the category of each unit, so read them from the standard rather than from a generic table. And IEC 60422 states that condition monitoring by furanic compounds is outside its scope; furan analysis has its own method, IEC 61198.
+  Two consequences follow. Limits and intervals depend on the category of each unit, so read them from the standard rather than from a generic table. Our guide to [reading IEC 60422 results](/blog/iec-60422-transformer-oil-condition) follows the standard step by step, from equipment category to test group, condition class and maintenance action. And IEC 60422 states that condition monitoring by furanic compounds is outside its scope; furan analysis has its own method, IEC 61198.
 
   Sampling has its own standard as well. The 2023 edition of [IEC 60567](https://connect.snv.ch/en/iec-60567-2023-ed5) now refers oil sampling to IEC 60475:2022 and keeps the guidance on free-gas sampling, gas extraction and gas chromatography.
 
@@ -128,7 +130,7 @@ markdown_content: |-
   ## FAQ
 
   ### How often should transformer oil be tested?
-  It depends on the equipment category. IEC 60422 groups equipment into categories and recommends a test frequency for each, and a changing trend is a reason to sample sooner than the baseline.
+  It depends on the equipment category. IEC 60422 groups equipment into categories and recommends a test frequency for each, and a changing trend is a reason to sample sooner than the baseline. Our [IEC 60422 guide](/blog/iec-60422-transformer-oil-condition) explains how the frequency is set and what a change in condition class means.
 
   ### Is dissolved gas analysis part of IEC 60422?
   The test clauses of IEC 60422 cover oil quality. Sampling of free gases and the analysis of dissolved gases are in IEC 60567, and their interpretation is in IEC 60599.

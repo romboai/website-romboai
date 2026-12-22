@@ -84,7 +84,7 @@ markdown_content: |-
   ## FAQ
 
   ### What is a normal water content for transformer oil?
-  It depends on the equipment, its voltage class and the oil temperature at sampling. Use the maintenance guidance your organization applies, such as IEC 60422, and judge each result against the trend for that transformer.
+  It depends on the equipment, its voltage class and the oil temperature at sampling. Use the maintenance guidance your organization applies, such as IEC 60422, and judge each result against the trend for that transformer. Our guide to [reading IEC 60422 results](/blog/iec-60422-transformer-oil-condition) explains how the standard links equipment categories, tests and maintenance actions.
 
   ### Can an online moisture sensor replace Karl Fischer titration?
   Not directly. A sensor reports relative saturation continuously, while Karl Fischer gives an absolute concentration on a sample. They are complementary: the sensor shows behavior over temperature cycles, the titration anchors the absolute value.
