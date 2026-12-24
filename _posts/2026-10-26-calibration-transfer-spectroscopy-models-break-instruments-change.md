@@ -125,6 +125,8 @@ markdown_content: |-
 
   That is why the test belongs on your instruments: paired samples on each, predictions compared with your reference method, acceptance limits agreed first. For a [crude oil lab](/use-cases/crude-oil-monitoring/) or a [transformer oil lab](/use-cases/transformer-oil-monitoring/) with more than one NMR system or site, a feasibility review starts from your own samples and reference methods, and paired measurements on each instrument belong in the test design. Our posts on [multi-instrument compatibility](/blog/NMR_instrument_compatibility) and [multi-site deployment](/blog/NMR_deployment_multisite_scalability) describe the architecture; the [comparison of lab testing, NIR and high-field NMR](/blog/ai-crude-oil-analysis-lab-vs-nir-vs-high-field-nmr) covers the alternatives. To test transfer on your own samples, start with a [feasibility review](/nmr-feasibility/).
 
+  To receive new guides on calibration and validation when they are published, you can subscribe to the [Rombo AI newsletter](#newsletter-heading-article) at the bottom of this page.
+
   ## FAQ
 
   ### Can a bias correction alone be enough?

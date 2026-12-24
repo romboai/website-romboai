@@ -148,6 +148,8 @@ markdown_content: |-
 
   If library coverage is the bottleneck in an NMR compound-identification workflow, [explore Spectra](https://spectra.rombo.ai) and evaluate its ranked output against the orthogonal evidence required by your laboratory.
 
+  To receive new guides on compound identification when they are published, you can subscribe to the [Rombo AI newsletter](#newsletter-heading-article) at the bottom of this page.
+
   ## FAQs
 
   ### Is a 90% spectral match a confirmed identification?
