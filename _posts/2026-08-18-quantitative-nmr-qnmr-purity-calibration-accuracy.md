@@ -137,4 +137,6 @@ markdown_content: |-
   ## Key Takeaway
 
   qNMR derives quantity directly from NMR signal area and a reference, so analysts can achieve traceable purity measurements without building a compound-specific calibration curve. Accuracy requires complete relaxation and controlled acquisition, plus reference values supported by documented purity and uncertainty. Manual interpretation and review often set turnaround time. AI-assisted analysis can shorten that work by checking spectra and calculations more quickly while preserving the same acceptance criteria.
+
+  To receive new guides on qNMR and NMR data analysis when they are published, you can subscribe to the [Rombo AI newsletter](#newsletter-heading-article) at the bottom of this page.
 ---
